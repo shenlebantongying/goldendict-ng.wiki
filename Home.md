@@ -1,0 +1,1 @@
+https://lingvoboard.ru/store/html/DSLReference_HTML/index.html
